@@ -1,0 +1,99 @@
+/* Estilos de la demo — sin frameworks, CSS plano para mantener el foco en React */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: #0f172a;
+  color: #f1f5f9;
+}
+
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+.app__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.app__header h1 {
+  font-size: 1.4rem;
+}
+
+.app__add-btn {
+  background: #38bdf8;
+  color: #0f172a;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.vehicle-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.vehicle-list__empty {
+  text-align: center;
+  color: #94a3b8;
+  padding: 2rem 0;
+}
+
+.vehicle-card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.vehicle-card__header {
+  display: flex;
+  flex-direction: column;
+}
+
+.vehicle-card__plate {
+  font-weight: 700;
+}
+
+.vehicle-card__service {
+  font-size: 0.8rem;
+  color: #38bdf8;
+}
+
+.vehicle-card__timer {
+  font-family: 'Courier New', monospace;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.vehicle-card__btn {
+  background: transparent;
+  border: 1px solid #475569;
+  color: #f1f5f9;
+  border-radius: 6px;
+  padding: 0.4rem 0.7rem;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.vehicle-card__btn:hover {
+  background: #334155;
+}
